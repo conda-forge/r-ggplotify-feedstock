@@ -3,7 +3,7 @@
 
 package:
   name: r-ggplotify
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 19000b0273d792dffb6862d417fe7d259a3708b72bcce43623c1b14e0707e384
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
